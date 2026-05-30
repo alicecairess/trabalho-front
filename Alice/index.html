@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Pessoal</title>
+    <link rel="stylesheet" href="style.css">
+
+    
+</head>
+<body>
+
+    <header id="topo">
+        <section>
+            <h1 id="tituloPrincipal">Alice Caires</h1>
+
+            <p id="subtitulo">Olá, muito prazer. Me chamo Alice, sou uma desenvolvedora em formação! </p>
+
+            <nav>
+                <ul class="menu">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#informacoes">Informações</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <button id="btnInterativo">Clique para mudar o visual</button>
+        </section>
+        
+        <section class="foto-section">
+            <a href="#sobre" style="text-decoration: none; color: inherit;">
+                <div class="foto-wrapper">
+                <img id="foto" src="foto.jpeg" alt="Foto de perfil" class="foto">
+                </div>
+            </a>
+        </section>
+
+    </header>
+
+    <main>
+
+    <div class="container-caixas">
+        
+        <section id="sobre" class="secao">
+            <h2>Sobre mim</h2>
+
+            <!-- <img src="foto.jpeg" alt="Foto de perfil" class="foto"> -->
+
+            <p id="textoSobre">
+               Sou estudante de Análise e Desenvolvimento de Sistemas, com interesse em desenvolvimento de bancos de dados, testes de sistemas e criação de páginas web interativas. 
+            </p>
+            <p id="textoSobre">
+               Atualmente, estou desenvolvendo meus primeiros projetos em programação, buscando aprimorar continuamente minhas habilidades técnicas e práticas no desenvolvimento de software.
+            </p>
+        </section>
+
+        <section id="informacoes" class="secao">
+            <h2>Experiência</h2>
+
+            <ul style="text-align: left;">
+                <li><strong>Formação:</strong> Cursando ADS</li>
+                <br>
+                <li><strong>Experiência:</strong> Sem atuação na área, por enquanto</li>
+                <br>
+                <li><strong>Objetivo:</strong> Estou sempre em busca de novos aprendizados e desafios que contribuam para meu crescimento, embora ainda esteja no início da minha trajetória profissional. Tenho grande interesse em ingressar na área de desenvolvimento de software, especialmente no desenvolvimento web e banco de dados.</li>
+            </ul>
+        </section>
+
+        <section id="habilidades" class="secao">
+            <h2>Competências</h2>
+
+            <ul class="lista-habilidades">
+                <li>HTML/CSS básicos</li>
+                <br>
+                <li>Banco de dados/SQL</li>
+                <br>
+                <li>Back-end</li>
+                <br>
+            </ul>
+
+        </section>
+
+        <section id="contato" class="secao">
+            <h2>Contato</h2>
+
+            <p>Email: contatoalicecaires@gmail.com</p>
+            <p>Telefone: (31) 98789-3087</p>
+
+        </section>
+    </div>
+
+    </main>
+
+    <footer>
+
+        <p> © 2026 Desenvolvido por Alice Caires </p>
+        <a href="#topo" class="link-voltar">Voltar ao topo</a>
+
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+
+        let button = document.getElementById("btnInterativo");
+        let foto = document.getElementById("foto");
+
+
+        button.addEventListener("click", (event) => {
+            foto.style.opacity = .5;
+            foto.classList.add("wiggle");
+            foto.parentElement.style.transition = '0.3s';
+            foto.parentElement.style.transform = "scale(1.5)";
+
+            setTimeout(() => {
+                foto.style.opacity = 1;
+                foto.parentElement.style.transform = "scale(1)";
+
+                foto.classList.remove("wiggle")
+            }, 1500)
+        })
+    </script>
+</body>
+</html>
